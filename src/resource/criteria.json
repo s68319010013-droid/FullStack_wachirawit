@@ -1,0 +1,46 @@
+{
+    "teacher": {
+        "name": "นาย วชิรวิทย์ เชียววงษ์",
+        "department": "แผนกคอมพิวเตอร์"
+    
+},
+"criteria": [
+    {
+        "id": 1,
+        "title": "การเตรียมการสอน",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {
+        "id": 2,
+        "title": "การการจัดกิจกรรมการเรียนรู้",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {
+        "id": 3,
+        "title": "การวัดผลและประเมินผล",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {
+        "id": 4,
+        "title": "การทำแบบทดสอบ",
+        "score": null,
+        "pass": true,
+        "note": ""
+    },
+    {
+        "id": 5,
+        "title": "ความคิดสร้างสรรค์",
+        "score": null,
+        "pass": true,
+        "note": ""
+    }
+]
+
+}
+
